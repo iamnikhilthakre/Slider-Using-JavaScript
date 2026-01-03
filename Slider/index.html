@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Slider</title>
+
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #0f172a, #020617);
+        font-family: "Segoe UI", sans-serif;
+      }
+      .slider-container {
+        background: #020617;
+        padding: 24px;
+        border-radius: 20px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+        width: 70%;
+        text-align: center;
+      }
+
+      .slider-container img {
+        width: 100%;
+        height: 700px;
+        object-fit: cover;
+        border-radius: 16px;
+        transition: opacity 0.3s ease-in-out;
+      }
+
+      .controls {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 15px;
+      }
+
+      button {
+        background: linear-gradient(135deg, #6366f1, #8b5cf6);
+        border: none;
+        padding: 10px 16px;
+        border-radius: 8px;
+        color: white;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      button:hover {
+        opacity: 0.9;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="slider-container">
+      <img id="sliderImg" src="" alt="slider image" />
+      <div class="controls">
+        <button onclick="prev()">⬅ Prev</button>
+        <button onclick="next()">Next ➡</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
